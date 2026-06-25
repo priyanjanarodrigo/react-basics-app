@@ -36,6 +36,7 @@ const App: React.FC = (): JSX.Element => {
         <button className='btn-navigate' onClick={() => navigate('/use-callback')}>useCallback</button>
         <button className='btn-navigate' onClick={() => navigate('/custom-hooks')}>useLocalStorage (Custom Hooks)</button>
         <button className='btn-navigate' onClick={() => navigate('/use-layout-effect')}>useLayoutEffect</button>
+        <button className='btn-navigate' onClick={() => navigate('/use-transition')}>useTransition</button>
       </nav>
 
       <main>
