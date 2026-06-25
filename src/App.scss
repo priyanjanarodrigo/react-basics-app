@@ -1,0 +1,27 @@
+body {
+  background-color: rgb(0, 0, 0);
+
+  .app-wrapper {
+    background-color: rgb(27, 24, 52);
+    // Setting height to viewport height or the content height, whichever is greater, to ensure the background covers the entire page
+    height: max(100vh, 100%);
+    width: 100vw;
+    margin: 0 auto;
+    padding: 10px;
+    box-shadow: 5px 2px 25px 3px rgb(255, 236, 236);
+    text-align: center;
+    color: white;
+
+    #main-nav-bar {
+      display: block;
+
+      .btn-navigate {
+        margin: 0 5px;
+      }
+
+      .btn-navigate:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}

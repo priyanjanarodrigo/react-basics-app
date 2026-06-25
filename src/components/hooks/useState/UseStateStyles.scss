@@ -1,0 +1,17 @@
+#count-card {
+    margin-top: 20px;
+
+    button {
+        width: 50px;
+        height: 40px;
+        cursor: pointer;
+    }
+
+    #count-span {
+        padding: 10px;
+        margin: 0 10px;
+        color: #000;
+        background-color: white;
+        border: 2px solid rgb(141, 242, 141);
+    }
+}
