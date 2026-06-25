@@ -14,9 +14,8 @@ import { useUpdateLogger } from "./useUpdateLogger";
  With custom hooks, you can encapsulate and reuse stateful logic across different components, making your code more modular and maintainable.
 */
 export const CustomHooks: React.FC = (): JSX.Element => {
-
-    /* Below are some custom react hooks: useLocalStorage and useUpdateLogger.
-       It allows users to input their name, which is stored in localStorage and logged to the console whenever it changes.*/
+    /* Below are some custom react hooks: useLocalStorage and useUpdateLogger. They allow users to input their name, which is stored in 
+       localStorage and logged to the console whenever it changes.*/
 
     /* useLocalStorage is a custom hook that synchronizes a stateful value with localStorage. */
     const [name, setName] = useLocalStorage('name', '') as [string, (value: string) => void];

@@ -15,6 +15,7 @@ import { UseReducer } from './components/hooks/useReducer/UseReducer.tsx'
 import { ContextApi } from './components/hooks/useContext/ContextApi.tsx'
 import { UseCallback } from './components/hooks/useCallback/UseCallback.tsx'
 import { CustomHooks } from './components/hooks/customHooks/CustomHooks.tsx'
+import { UseLayoutEffect } from './components/hooks/useLayoutEffect/UseLayoutEffect.tsx'
 
 
 /*
@@ -56,6 +57,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="use-reducer" element={<UseReducer />} />
           <Route path="use-callback" element={<UseCallback />} />
           <Route path="custom-hooks" element={<CustomHooks />} />
+          <Route path="use-layout-effect" element={<UseLayoutEffect />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
