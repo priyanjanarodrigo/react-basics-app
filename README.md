@@ -1,3 +1,7 @@
+# React Basics App
+
+A React learning project that demonstrates core React concepts, including JSX/TSX, components, props, state management, event handling, forms, conditional rendering, and Hooks.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -72,7 +76,3 @@ export default defineConfig([
 ])
 ```
 
-# References
-
-- React Full Course 2026 : https://www.youtube.com/watch?v=Wt3isV2irrA
-# react-basics-app
