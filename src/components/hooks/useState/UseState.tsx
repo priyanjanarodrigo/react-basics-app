@@ -87,7 +87,6 @@ export const UseState: React.FC = (): JSX.Element => {
     return (
         <div>
             <h1>useState</h1>
-
             <hr />
             <div id="user-card">
                 <h2>Setting an object as state using useState</h2>

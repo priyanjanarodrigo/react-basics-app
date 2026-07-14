@@ -27,16 +27,7 @@ const App: React.FC = (): JSX.Element => {
     <div className='app-wrapper'>
       <nav id='main-nav-bar'>
         <button className='btn-navigate' onClick={() => navigate('/')}>Home</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-state')}>useState</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-effect')}>useEffect</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-memo')}>useMemo</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-ref')}>useRef</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-context')}>useContext (Context API)</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-reducer')}>useReducer</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-callback')}>useCallback</button>
-        <button className='btn-navigate' onClick={() => navigate('/custom-hooks')}>useLocalStorage (Custom Hooks)</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-layout-effect')}>useLayoutEffect</button>
-        <button className='btn-navigate' onClick={() => navigate('/use-transition')}>useTransition</button>
+        <button className='btn-navigate' onClick={() => navigate('/hooks')}>Hooks</button>
       </nav>
 
       <main>

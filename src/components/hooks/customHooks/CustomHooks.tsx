@@ -1,6 +1,7 @@
-import { type JSX } from "react";
+import { useState, type JSX } from "react";
 import { useLocalStorage } from "./useLocalStorage";
 import { useUpdateLogger } from "./useUpdateLogger";
+import { useAlert } from "./useAlert";
 
 /* 
  ==============================================================================================================================================
@@ -23,10 +24,15 @@ export const CustomHooks: React.FC = (): JSX.Element => {
     /* useUpdateLogger is a custom hook that logs a message to the console whenever the provided value changes. */
     useUpdateLogger(name);
 
+
+    const [message, setMessage] = useState<string>('');
+
+    /* useAlert is a custom hook that displays an alert message whenever the provided message changes. */
+    useAlert(message);
+
     return (
         <div>
-            <h1>useLocalStorage (Custom Hooks)</h1>
-            <hr />
+            <h1>useLocalStorage, useUpdateLogger & useAlert (Custom Hooks)</h1>
             <div>
                 <input
                     type="text"
@@ -42,6 +48,11 @@ export const CustomHooks: React.FC = (): JSX.Element => {
                     Also you can try refreshing the page to see that the name persists in localStorage.</p>
                 <hr />
                 <p>Open the "Console" tab in your browser's developer tools to see the log messages from the useUpdateLogger hook.</p>
+            </div>
+            <hr />
+            <div>
+                <h1>useAlert</h1>
+                Type a message to trigger an alert: <input type="text" value={message} onChange={(e) => setMessage(e.target.value)} />
             </div>
         </div>
     );
