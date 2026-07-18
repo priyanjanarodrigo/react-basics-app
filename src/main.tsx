@@ -19,6 +19,7 @@ import { UseLayoutEffect } from './components/hooks/useLayoutEffect/UseLayoutEff
 import { UseTransition } from './components/hooks/useTransition/UseTransition.tsx'
 import { UseDeferredValue } from './components/hooks/useDeferredValue/UseDeferredValue.tsx'
 import { Hooks } from './components/hooks/Hooks.tsx'
+import { UseImperativeHandle } from './components/hooks/useImperativeHandle/UseImperativeHandle.tsx'
 
 
 /*
@@ -74,6 +75,7 @@ createRoot(document.getElementById('root')!).render(
             <Route path="use-layout-effect" element={<UseLayoutEffect />} />
             <Route path="use-transition" element={<UseTransition />} />
             <Route path="use-deferred-value" element={<UseDeferredValue />} />
+            <Route path="use-imperative-handle" element={<UseImperativeHandle />} />
           </Route>
 
           <Route path="*" element={<NotFound />} />

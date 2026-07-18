@@ -21,6 +21,7 @@ export const Hooks: React.FC = (): JSX.Element => {
                 <button className='btn-navigate' onClick={() => navigate('/hooks/use-layout-effect')}>useLayoutEffect</button>
                 <button className='btn-navigate' onClick={() => navigate('/hooks/use-transition')}>useTransition</button>
                 <button className='btn-navigate' onClick={() => navigate('/hooks/use-deferred-value')}>useDeferredValue</button>
+                <button className='btn-navigate' onClick={() => navigate('/hooks/use-imperative-handle')}>useImperativeHandle</button>
             </div>
             <hr />
             <div>
