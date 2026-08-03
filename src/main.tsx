@@ -20,6 +20,8 @@ import { UseTransition } from './components/hooks/useTransition/UseTransition.ts
 import { UseDeferredValue } from './components/hooks/useDeferredValue/UseDeferredValue.tsx'
 import { Hooks } from './components/hooks/Hooks.tsx'
 import { UseImperativeHandle } from './components/hooks/useImperativeHandle/UseImperativeHandle.tsx'
+import { UseDebugValue } from './components/hooks/useDebugValue/UseDebugValue.tsx'
+import { UseId } from './components/hooks/useId/UseId.tsx'
 
 
 /*
@@ -76,6 +78,8 @@ createRoot(document.getElementById('root')!).render(
             <Route path="use-transition" element={<UseTransition />} />
             <Route path="use-deferred-value" element={<UseDeferredValue />} />
             <Route path="use-imperative-handle" element={<UseImperativeHandle />} />
+            <Route path="use-debug-value" element={<UseDebugValue />} />
+            <Route path="use-id" element={<UseId />} />
           </Route>
 
           <Route path="*" element={<NotFound />} />

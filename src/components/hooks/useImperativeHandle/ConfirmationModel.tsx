@@ -4,6 +4,7 @@ import './ConfirmationModelStyles.scss';
 
 /**
  * ConfirmationModelProps is an interface that defines the shape of the props object for the ConfirmationModel component.
+ *
  * It contains three properties:
  * - isOpen: a boolean indicating whether the modal is open or closed.
  * - onClose: a function that will be called when the modal is closed.
