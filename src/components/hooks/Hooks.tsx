@@ -24,6 +24,8 @@ export const Hooks: React.FC = (): JSX.Element => {
                 <button className='btn-navigate' onClick={() => navigate('/hooks/use-imperative-handle')}>useImperativeHandle</button>
                 <button className='btn-navigate' onClick={() => navigate('/hooks/use-debug-value')}>useDebugValue</button>
                 <button className='btn-navigate' onClick={() => navigate('/hooks/use-id')}>useId</button>
+                <button className='btn-navigate' onClick={() => navigate('/hooks/use-effect-event')}>useEffectEvent</button>
+                <button className='btn-navigate' onClick={() => navigate('/hooks/use')}>use</button>
             </div>
             <hr />
             <div>

@@ -22,6 +22,8 @@ import { Hooks } from './components/hooks/Hooks.tsx'
 import { UseImperativeHandle } from './components/hooks/useImperativeHandle/UseImperativeHandle.tsx'
 import { UseDebugValue } from './components/hooks/useDebugValue/UseDebugValue.tsx'
 import { UseId } from './components/hooks/useId/UseId.tsx'
+import { UseEffectEvent } from './components/hooks/useEffectEvent/UseEffectEvent.tsx'
+import { Use } from './components/hooks/use/Use.tsx'
 
 
 /*
@@ -80,6 +82,8 @@ createRoot(document.getElementById('root')!).render(
             <Route path="use-imperative-handle" element={<UseImperativeHandle />} />
             <Route path="use-debug-value" element={<UseDebugValue />} />
             <Route path="use-id" element={<UseId />} />
+            <Route path="use-effect-event" element={<UseEffectEvent />} />
+            <Route path="use" element={<Use />} />
           </Route>
 
           <Route path="*" element={<NotFound />} />
